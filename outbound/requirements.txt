@@ -1,0 +1,11 @@
+# Core email engine (outbound/email_bud)
+resend==2.7.0
+flask==3.1.0
+pydantic==2.10.6
+python-dotenv==1.0.1
+rich==13.9.4
+svix==1.62.0
+requests>=2.31.0,<2.32.3
+
+# Lead enrichment (outbound/email_bud/cli/enrich_leads.py)
+crawl4ai==0.3.8

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5c6bc738-aa61-4cfc-a57c-de660be2638a",
+    "type": "QUESTION",
+    "priority": "normal",
+    "lead_id": "911",
+    "email": "rhigden12@gmail.com",
+    "name": "Rhigden Test",
+    "company": "Syntolabs",
+    "note": "Reply: can you tell more about syntolabs and what you guys do plz",
+    "status": "open",
+    "created_at": "2026-04-02T23:10:22.099241+00:00",
+    "due_at": "2026-04-03T03:10:22.099241+00:00",
+    "completed_at": null,
+    "completed_by": null,
+    "extra": {
+      "fit_score": "80",
+      "engagement_score": "50",
+      "total_score": "130"
+    }
+  },
+  {
+    "id": "420723d1-f06f-434f-9552-38d79b69df1a",
+    "type": "BOOKING_INTENT",
+    "priority": "urgent",
+    "lead_id": "911",
+    "email": "rhigden12@gmail.com",
+    "name": "Rhigden Test",
+    "company": "Syntolabs",
+    "note": "Reply: hows it going?book me in",
+    "status": "open",
+    "created_at": "2026-04-02T23:10:36.601376+00:00",
+    "due_at": "2026-04-03T01:10:36.601376+00:00",
+    "completed_at": null,
+    "completed_by": null,
+    "extra": {
+      "fit_score": "80",
+      "engagement_score": "50",
+      "total_score": "130"
+    }
+  }
+]

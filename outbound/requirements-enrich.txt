@@ -1,0 +1,3 @@
+# Lead enrichment (outbound/email_bud/cli/enrich_leads.py)
+# Install separately if needed — may require Python 3.12 due to greenlet/playwright
+crawl4ai>=0.4.0

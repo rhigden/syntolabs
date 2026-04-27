@@ -1,0 +1,16 @@
+{
+  "name": "syntolabs-webhooks",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "webhook-worker.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "types": "wrangler types"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260425.1",
+    "typescript": "^5",
+    "wrangler": "^4.85.0"
+  }
+}

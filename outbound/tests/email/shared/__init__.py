@@ -1,0 +1,1 @@
+# tests.email.shared package

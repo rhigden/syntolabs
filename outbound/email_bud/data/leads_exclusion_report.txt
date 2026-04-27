@@ -1,0 +1,47 @@
+LEAD DATABASE CLEANING REPORT
+==================================================
+
+FILTERING CRITERIA APPLIED:
+------------------------------
+EXCLUDED VERTICALS:
+  - Talent / Recruitment / Staffing
+  - Sports / Esports / Gaming
+  - Entertainment / Film / Music / Podcast / TV
+  - Healthcare / Medical / Pharma / Dental
+  - Cannabis / Marijuana
+  - Real Estate / Property
+  - CPG / Consumer Packaged Goods
+  - Nonprofit / Fundraising
+
+EXCLUDED COMPANY PATTERNS:
+  - Pure influencer companies (not marketing agencies)
+  - Generic media companies (podcast, radio, film)
+  - Domain-for-sale placeholder sites
+  - Personal branding / solo consultants
+
+KEPT (TARGET ICP):
+  - B2B Marketing Agencies
+  - Digital Marketing Agencies
+  - Lead Gen / Demand Gen Agencies
+  - Growth / Outbound / GTM Agencies
+  - PPC / SEO / SEM Agencies
+  - B2B Service Firms (5-50 employees)
+
+SCORING CRITERIA:
+  - Marketing agency keywords: +50 points
+  - B2B/Demand Gen focus: +15-20 points
+  - Team size 5-50: +20 points
+  - Team size 2-5 or 50-100: +10 points
+  - Founder/CEO/President: +15 points
+  - Partner/CMO/VP/Director: +10 points
+
+==================================================
+
+Original leads: 783
+Excluded: 105
+Agency flags fixed: 48
+Cleaned leads: 678
+
+ICP-fit (score >= 50): 267 (39.4%)
+Partial fit (score >= 30): 267 (39.4%)
+Low fit (< 30): 411 (60.6%)

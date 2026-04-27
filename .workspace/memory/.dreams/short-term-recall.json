@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "updatedAt": "2026-04-16T02:25:33.074Z",
+  "entries": {
+    "memory:memory/2026-04-10.md:33:68": {
+      "key": "memory:memory/2026-04-10.md:33:68",
+      "path": "memory/2026-04-10.md",
+      "startLine": 33,
+      "endLine": 68,
+      "source": "memory",
+      "snippet": "- `context/` is now the primary reference for shared business knowledge ### Updated: `.workspace/AGENTS.md` (Theo's workspace) - Session startup now includes reading `context/` after SOUL.md ### Updated: `.workspace/TOOLS.md` (Theo's workspace) - Project structure updated to show `context/` at top - Key paths table now leads with `~/Desktop/system/context/` ## What Didn't Change - All `.workspace/` folders left untouched — SOUL, AGENTS, HEARTBEAT, TOOLS, USER, IDENTITIY files remain in each agent's workspace - `context/` is additive — it's a new source of truth layered on top ## Why This Matters Before: business knowledge (offer, ICP, rules, sequences) was duplicated across 5 workspa",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.6316426520693359,
+      "maxScore": 0.6316406969856434,
+      "firstRecalledAt": "2026-04-10T18:23:18.286Z",
+      "lastRecalledAt": "2026-04-16T02:25:33.074Z",
+      "queryHashes": [
+        "c1274a013e94",
+        "c34cd79d41ca"
+      ],
+      "recallDays": [
+        "2026-04-10",
+        "2026-04-15"
+      ],
+      "conceptTags": [
+        "workspace/agents.md",
+        "soul.md",
+        "workspace/tools.md",
+        "desktop/system/context",
+        "context",
+        "now",
+        "the",
+        "primary"
+      ]
+    },
+    "memory:memory/2026-04-10.md:1:45": {
+      "key": "memory:memory/2026-04-10.md:1:45",
+      "path": "memory/2026-04-10.md",
+      "startLine": 1,
+      "endLine": 45,
+      "source": "memory",
+      "snippet": "# Session Briefing — 2026-04-10 ## What Changed ### New: `context/` folder at workspace root Created a new shared knowledge base at `~/Desktop/system/context/`. This is the **single source of truth** for business knowledge that ALL agents should read — OpenClaw, OpenCode, Claude Code, any agent. **Structure:** ``` context/ ├── me.md Rhigden — who you are, Calendly, timezone ├── rules.md Critical system rules — DRY_RUN, locking, webhooks ├── business/ │ ├── syntolabs.md Company, product, guarantee, competitors │ ├── offer.md Pricing tiers, expansion modules, guarantee │ └── icp.md ICP, disqualifiers, objection handling ├── ops/ │ ├── sequences.m",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.6315179654516092,
+      "maxScore": 0.6315161760533101,
+      "firstRecalledAt": "2026-04-10T18:23:18.286Z",
+      "lastRecalledAt": "2026-04-16T02:25:33.074Z",
+      "queryHashes": [
+        "c1274a013e94",
+        "c34cd79d41ca"
+      ],
+      "recallDays": [
+        "2026-04-10",
+        "2026-04-15"
+      ],
+      "conceptTags": [
+        "desktop/system/context",
+        "me.md",
+        "rules.md",
+        "dry-run",
+        "syntolabs.md",
+        "offer.md",
+        "icp.md",
+        "sequences.m"
+      ]
+    }
+  }
+}

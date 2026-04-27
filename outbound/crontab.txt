@@ -1,0 +1,17 @@
+# Synto Labs — Outbound Engine (Mac/Linux)
+# 5 jobs only. No fluff.
+
+# 1. Send drip — Tue-Thu 9am + 11am ET
+0 13,15 * * 2,3,4 cd /path/to/outbound && .venv/bin/python email_bud/cli/send_drip.py >> email_bud/data/logs/send_drip.log 2>&1
+
+# 2. Reply handler — every 10 min
+*/10 * * * * cd /path/to/outbound && .venv/bin/python email_bud/cli/reply_handler.py >> email_bud/data/logs/reply_handler.log 2>&1
+
+# 3. Webhook server — keepalive (restart if dead)
+*/5 * * * * pgrep -f start_webhook.py > /dev/null || cd /path/to/outbound && .venv/bin/python email_bud/cli/start_webhook.py >> email_bud/data/logs/webhook_server.log 2>&1 &
+
+# 4. System monitor — every 30 min
+*/30 * * * * cd /path/to/outbound && .venv/bin/python email_bud/cli/system_monitor.py >> email_bud/data/logs/system_monitor.log 2>&1
+
+# 5. Backup — daily midnight
+0 4 * * * cd /path/to/outbound && .venv/bin/python email_bud/cli/backup_data.py >> email_bud/data/logs/backup.log 2>&1
